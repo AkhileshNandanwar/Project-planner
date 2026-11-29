@@ -1,0 +1,17 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/
+*.db
+*.db-*
+*.sqlite*
+*.xlsx
+*.xls
+*.csv
+.env
+.env.*
+.vscode/
+*.zip
+*.log
+.streamlit/secrets.toml
